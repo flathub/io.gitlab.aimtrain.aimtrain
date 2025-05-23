@@ -12,7 +12,7 @@ index a6a383a..6d68edf 100644
  Type=Application
  Terminal=false
 diff --git a/flatpak/io.gitlab.jazztickets.aimtrain.metainfo.xml b/flatpak/io.gitlab.jazztickets.aimtrain.metainfo.xml
-index 18feffe..3826e95 100644
+index 18feffe..659127e 100644
 --- a/flatpak/io.gitlab.jazztickets.aimtrain.metainfo.xml
 +++ b/flatpak/io.gitlab.jazztickets.aimtrain.metainfo.xml
 @@ -1,7 +1,7 @@
@@ -25,3 +25,37 @@ index 18feffe..3826e95 100644
  	<developer id="io.gitlab">
  		<name>jazztickets</name>
  	</developer>
+@@ -21,27 +21,27 @@
+ 	<screenshots>
+ 		<screenshot type="default">
+ 			<caption>Shooting multiple targets</caption>
+-			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/1_multi.webp</image>
++			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/1_multi.png</image>
+ 		</screenshot>
+ 		<screenshot>
+ 			<caption>Following a moving target</caption>
+-			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/2_follow.webp</image>
++			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/2_follow.png</image>
+ 		</screenshot>
+ 		<screenshot>
+ 			<caption>Playing the Reaction Shot stage</caption>
+-			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/3_react.webp</image>
++			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/3_react.png</image>
+ 		</screenshot>
+ 		<screenshot>
+ 			<caption>Configuring a stage</caption>
+-			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/4_options.webp</image>
++			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/4_options.png</image>
+ 		</screenshot>
+ 		<screenshot>
+ 			<caption>Viewing highscores</caption>
+-			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/5_highscores.webp</image>
++			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/5_highscores.png</image>
+ 		</screenshot>
+ 		<screenshot>
+ 			<caption>Updating control settings</caption>
+-			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/6_settings.webp</image>
++			<image type="source" width="1920" height="1080">https://aimtrain.gitlab.io/img/screenshots/6_settings.png</image>
+ 		</screenshot>
+ 	</screenshots>
+ 	<metadata_license>CC0-1.0</metadata_license>
